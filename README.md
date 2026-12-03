@@ -1,4 +1,4 @@
-# Python for AI Engineering
+# Production Python for AI Engineering
 
 Course notebooks, grouped by module. **41 required + 2 optional.**
 
